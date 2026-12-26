@@ -3,7 +3,8 @@ Django==2.2.0          # CVE-2019-14234 (SQL Injection), CVE-2019-19844 (Account
 Flask==0.12.2          # CVE-2018-1000656 (Denial of Service)
 PyYAML==3.12           # CVE-2017-18342 (Arbitrary Code Execution)
 requests==2.19.1       # CVE-2018-18074 (Credential Exposure)
-urllib3==1.24.1        # CVE-2019-11324 (Certificate Verification Bypass)
+urllib3==1.23          # CVE-2019-11324 (Certificate Verification Bypass)
 Jinja2==2.10           # CVE-2019-10906 (Sandbox Escape)
 Pillow==6.2.0          # CVE-2020-5313 (Buffer Overflow)
 GitPython==3.1.29      # CVE-2022-24439 (Remote Code Execution)
+MarkupSafe<2.1         # Jinja2 2.10 does not start with a newer one
