@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/python:3.8-slim
+FROM public.ecr.aws/docker/library/python:3.11-slim
 WORKDIR /app
 # Pillow 6.2.0 has no ready-made package for ARM
 RUN apt-get update && apt-get install -y --no-install-recommends gcc libjpeg-dev zlib1g-dev git && rm -rf /var/lib/apt/lists/*
